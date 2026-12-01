@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://holynova.github.io/one_second_movie/">▶ 在线体验</a>
+  <a href="https://tools.xiaosang.cc/one-second-movie/">▶ 在线体验</a>
   ·
   <a href="https://github.com/holynova/one_second_movie">GitHub 仓库</a>
 </p>
